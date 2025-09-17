@@ -2,33 +2,42 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer base {
-  :root {
-    /* Cores do Pérolas das Profundezas */
-    --azul-profundo: #1e3a8a;
-    --verde-agua: #06b6d4;
-    --lavanda: #a855f7;
-    --dourado-suave: #fbbf24;
-    --branco-perola: #f8fafc;
-  }
-
-  body {
-    background: linear-gradient(135deg, #1e3a8a 0%, #06b6d4 100%);
-    min-height: 100vh;
-    font-family: Inter, system-ui, sans-serif;
-  }
+/* Estilos globais extras */
+body {
+  @apply bg-gray-50 text-gray-900 font-inter;
+  margin: 0;
+  padding: 0;
+}
+a {
+  @apply text-blue-600 hover:underline;
+}
+button {
+  @apply cursor-pointer;
+}
+input {
+  @apply border p-2 rounded w-full;
+}
+/* Containers */
+.container {
+  @apply max-w-7xl mx-auto px-4;
 }
 
-@layer components {
-  .card-mystical {
-    @apply bg-white/10 backdrop-blur-lg border border-white/20 rounded-xl shadow-xl;
-  }
-  
-  .text-mystical {
-    @apply text-white/90;
-  }
-  
-  .btn-mystical {
-    @apply bg-gradient-to-r from-purple-500 to-cyan-500 text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition-all duration-300;
-  }
+/* Shadows e bordas */
+.card {
+  @apply bg-white rounded shadow-md p-4;
 }
+
+/* Headers */
+h1, h2, h3, h4 {
+  @apply font-playfair font-bold;
+}
+
+/* Flex helpers */
+.flex-center {
+  @apply flex justify-center items-center;
+}
+
+/* Utilities adicionais */
+.mt-4 { @apply mt-4; }
+.mb-4 { @apply mb-4; }
+.p-4  { @apply p-4; }

@@ -14,7 +14,6 @@ export default function SignupPage() {
     if (error) setMessage(error.message)
     else setMessage('Cadastro realizado com sucesso! Verifique seu email.')
   }
-
   return (
     <div className="flex justify-center items-center h-screen bg-gray-50">
       <div className="bg-white p-8 rounded shadow-md w-full max-w-sm">
